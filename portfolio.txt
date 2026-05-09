@@ -1,10 +1,9 @@
-Name= Aanya Bhruguwar
-Class= 10th
-School Name= Vidyashilp Academy 
-Hobbies= Playing Piano
-Interests= Music, Research
-Favorite Subject= Science
-Career Goals= Something in the fields of biology
-Skills I have= Singing, Dancing, Debating
-
-
+Portfolio.txt
+Name: Aanya Bhruguwar
+Class: 10th
+School Name: Vidyashilp Academy 
+Hobbies: Singing, Dancing, PLaying PIano 
+Interests: Music, Performing Arts, Technology
+Favorite Subject: Science
+Career Goals: Along the fields of biology or Music
+Skills I have: Singing, Acting, Debating
